@@ -198,5 +198,115 @@
   "partner": "Cristalina Swimwear (Miami)",
   "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REPORTE DE VENTAS",
   "note": "USD 3.959,50 a TRM 3.505,00. Descrita como 'asesoría en diseño' sin prendas; por la regla de carpetas (REPORTE DE VENTAS = venta real) cuenta como venta, unidades 0."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-26",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35771",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-28",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35863",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-28",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35901",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-29",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35940",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-29",
+  "value": 94050,
+  "units": 1,
+  "invoice": "#35959",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": -1689832,
+  "units": -25,
+  "invoice": "NC 63",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME",
+  "note": "Devolución de la RFEL8324 (sep-2026). Subtotal sin IVA."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": -166235,
+  "units": -3,
+  "invoice": "NC 64",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME",
+  "note": "Devolución de la RFEL8425 (oct-2026). Subtotal sin IVA."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": 6769008,
+  "units": 101,
+  "invoice": "RFEL8493",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME",
+  "note": "Subtotal sin IVA, sin descuento."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-25",
+  "value": 2269409,
+  "units": 43,
+  "invoice": "RFEL8495",
+  "partner": "18 Razones SAS (Casa Viva)",
+  "carpeta": "11. NOVIEMBRE (comercial@)/FIRME",
+  "note": "Subtotal sin IVA, sin descuento."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-27",
+  "value": 5308706,
+  "units": 81,
+  "invoice": "RFEL8500",
+  "partner": "Dulce Menta SAS",
+  "carpeta": "11. NOVIEMBRE (comercial@)/CONSIGNACIÓN/REPORTE DE VENTAS",
+  "note": "Subtotal $9,520,924 − descuento $4,212,218, sin IVA."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-11-25",
+  "value": 700446,
+  "units": 0,
+  "invoice": "RFEL8494",
+  "partner": "Anatomikos S.A. de C.V. (San Pedro Sula, Honduras)",
+  "carpeta": "11. NOVIEMBRE (hellosales@)/FIRME",
+  "note": "USD 195 × TRM 3.592,03; asesoría de diseño, sin prendas — cuenta como venta real por estar en FIRME."
  }
 ]
