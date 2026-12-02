@@ -1,0 +1,22 @@
+[
+ {
+  "channel": "nacional",
+  "date": "2026-12-01",
+  "value": 87327,
+  "units": 1,
+  "invoice": "#36035",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 103.920 + envío 0 − IVA 16.593"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-01",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#36048",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 159.920 + envío 0 − IVA 25.534"
+ }
+]
