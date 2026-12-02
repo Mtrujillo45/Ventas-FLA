@@ -51,7 +51,7 @@
   "description": "Despacho en consignación — 61 prendas",
   "value": 3630890,
   "units": 61,
-  "note": "USD 1.000 (mercancía USD 900 + flete y seguro USD 100), TRM 3.630,89; 61 prendas según observaciones (la factura dice 63 cantidades). Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 11. NOVIEMBRE.",
-  "carpeta": "FACTURA EXPOR (carpeta vieja)"
+  "note": "USD 1.000 (mercancía USD 900 + flete y seguro USD 100), TRM 3.630,89; 61 prendas según observaciones (la factura dice 63 cantidades). Movida a 11. NOVIEMBRE/CONSIGNACIÓN/REMISIONES: trámite de exportación, no es venta.",
+  "carpeta": "11. NOVIEMBRE (hellosales@)/CONSIGNACIÓN/REMISIONES"
  }
 ]

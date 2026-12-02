@@ -308,5 +308,35 @@
   "partner": "Anatomikos S.A. de C.V. (San Pedro Sula, Honduras)",
   "carpeta": "11. NOVIEMBRE (hellosales@)/FIRME",
   "note": "USD 195 × TRM 3.592,03; asesoría de diseño, sin prendas — cuenta como venta real por estar en FIRME."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 134386,
+  "units": 1,
+  "invoice": "#35971",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 87327,
+  "units": 1,
+  "invoice": "#35972",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-11-30",
+  "value": 98084,
+  "units": 1,
+  "invoice": "#36005",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA (subtotal + envío − IVA del pedido en Shopify)"
  }
 ]
