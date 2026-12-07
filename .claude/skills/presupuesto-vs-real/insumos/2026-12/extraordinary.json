@@ -1,1 +1,24 @@
-[]
+[
+ {
+  "date": "2026-12-02",
+  "invoice": "RFEL8501",
+  "category": "CONSIGNACION",
+  "partner": "Cristalina Swimwear (Miami)",
+  "description": "Despacho en consignación — 13 prendas",
+  "value": 1570770,
+  "units": 13,
+  "note": "USD 450. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE. RFEL8501 y RFEL8502 tienen el mismo contenido: confirmar que no sea un duplicado.",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-02",
+  "invoice": "RFEL8502",
+  "category": "CONSIGNACION",
+  "partner": "Cristalina Swimwear (Miami)",
+  "description": "Despacho en consignación — 13 prendas",
+  "value": 1570770,
+  "units": 13,
+  "note": "USD 450. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE. RFEL8501 y RFEL8502 tienen el mismo contenido: confirmar que no sea un duplicado.",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)"
+ }
+]
