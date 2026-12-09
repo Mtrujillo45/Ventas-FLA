@@ -28,5 +28,25 @@
   "partner": "Falabella (marketplace vía Shopify)",
   "carpeta": "Shopify (Falabella marketplace)",
   "note": "Sin IVA: subtotal 139.900 + envío 0 − IVA 22.337"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-07",
+  "value": 109159,
+  "units": 1,
+  "invoice": "#36117",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 129.900 + envío 0 − IVA 20.741"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-04",
+  "value": 136445,
+  "units": 2,
+  "invoice": "RFEL8503",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 136.445 (IVA 25.925, total 162.370); 2 prendas LOVESSENCE. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  }
 ]
