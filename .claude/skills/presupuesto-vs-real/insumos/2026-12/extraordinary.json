@@ -20,5 +20,16 @@
   "units": 13,
   "note": "USD 450. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE. RFEL8501 y RFEL8502 tienen el mismo contenido: confirmar que no sea un duplicado.",
   "carpeta": "FACTURA EXPOR (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-07",
+  "invoice": "RFEL8504",
+  "category": "CONSIGNACION",
+  "partner": "Cristalina Swimwear (Miami)",
+  "description": "Despacho en consignación — 105 prendas",
+  "value": 3523113,
+  "units": 105,
+  "note": "USD 1.000 (mercancía USD 900 + flete y seguro USD 100), TRM 3.523,12. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE.",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)"
  }
 ]
