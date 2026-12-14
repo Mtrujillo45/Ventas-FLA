@@ -1,0 +1,50 @@
+{
+ "cutoff": "13 dic 2026, 23:59 hora Bogotá",
+ "month": "Diciembre 2026",
+ "grupos": [
+  {
+   "id": "online",
+   "titulo": "Online",
+   "responsables": "Verónica y Laura",
+   "textos": [
+    {
+     "canal": "Online",
+     "texto": "En rojo: $42.4M de $240.3M (17.6% de la meta); a la fecha deberíamos llevar $100.8M (41.9%). Unidades: 403 de 2.079 (esperado a la fecha: 872). Para cumplir faltan $197.9M: $11.0M y 93 unidades por día en los 18 días restantes."
+    }
+   ]
+  },
+  {
+   "id": "showroom",
+   "titulo": "Showroom",
+   "responsables": "Greisy",
+   "textos": [
+    {
+     "canal": "Showroom",
+     "texto": "En rojo: $6.3M de $35.0M (17.9% de la meta); a la fecha deberíamos llevar $14.7M (41.9%). Unidades: 62 de 303 (esperado a la fecha: 127). Para cumplir faltan $28.7M: $1.6M y 13 unidades por día en los 18 días restantes."
+    }
+   ]
+  },
+  {
+   "id": "mayoristas",
+   "titulo": "Mayoristas nacionales e internacionales",
+   "responsables": "Camila y Natalia",
+   "textos": [
+    {
+     "canal": "May. nacionales",
+     "texto": "En rojo: $18.7M de $85.0M (22.0% de la meta); a la fecha deberíamos llevar $35.6M (41.9%). Unidades: 282 de 1.288 (esperado a la fecha: 540). Para cumplir faltan $66.3M: $3.7M y 56 unidades por día en los 18 días restantes."
+    },
+    {
+     "canal": "May. internacionales",
+     "texto": "En rojo: $5.0M de $45.0M (11.2% de la meta); a la fecha deberíamos llevar $18.9M (41.9%). Unidades: 49 de 333 (esperado a la fecha: 140). Para cumplir faltan $40.0M. Este canal se factura por despachos, no a diario."
+    }
+   ]
+  }
+ ],
+ "total": {
+  "realValue": 72396512.28000009,
+  "budgetValue": 405300000,
+  "pctValue": 17.862450599555906,
+  "expectedValue": 169964516.12903225,
+  "pctElapsed": 41.935483870967744
+ }
+}

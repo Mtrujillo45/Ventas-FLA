@@ -48,5 +48,45 @@
   "partner": "Patopati S.A.S. (Medellín)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA 136.445 (IVA 25.925, total 162.370); 2 prendas LOVESSENCE. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-10",
+  "value": 1926767,
+  "units": 24,
+  "invoice": "RFEL8505",
+  "partner": "Colnic S.A. (Managua, Nicaragua)",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "USD 552 (mercancía USD 470 + flete y seguro USD 82, CIP) × TRM 3.490,52; 24 prendas. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (venta de producto con detalle de prendas), falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-10",
+  "value": 3102695,
+  "units": 25,
+  "invoice": "RFEL8507",
+  "partner": "Shop Greta SRL",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "USD 889,95 × TRM 3.486,37, FCA; 25 prendas. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-11",
+  "value": 6156605,
+  "units": 94,
+  "invoice": "RFEL8509",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA, sin descuento. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-11",
+  "value": 11995864,
+  "units": 182,
+  "invoice": "RFEL8510",
+  "partner": "18 Razones SAS (Casa Viva)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA, sin descuento (incluye envío nacional $25,208); 182 prendas (184 cantidades − 2 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  }
 ]
