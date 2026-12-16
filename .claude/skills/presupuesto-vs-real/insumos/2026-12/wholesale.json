@@ -88,5 +88,35 @@
   "partner": "18 Razones SAS (Casa Viva)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA, sin descuento (incluye envío nacional $25,208); 182 prendas (184 cantidades − 2 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-14",
+  "value": 109159,
+  "units": 1,
+  "invoice": "#36328",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 129.900 + envío 0 − IVA 20.741"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-15",
+  "value": 122605,
+  "units": 1,
+  "invoice": "#36383",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 145.900 + envío 0 − IVA 23.295"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-14",
+  "value": 1628336,
+  "units": 25,
+  "invoice": "RFEL8512",
+  "partner": "Diana Marcela Sandoval Zambrano (Bora Bora, Neiva)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 1.628.336 (IVA 309.384, total 1.937.720), sin descuento; 25 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  }
 ]
