@@ -31,16 +31,6 @@
  },
  {
   "channel": "nacional",
-  "date": "2026-12-07",
-  "value": 109159,
-  "units": 1,
-  "invoice": "#36117",
-  "partner": "Falabella (marketplace vía Shopify)",
-  "carpeta": "Shopify (Falabella marketplace)",
-  "note": "Sin IVA: subtotal 129.900 + envío 0 − IVA 20.741"
- },
- {
-  "channel": "nacional",
   "date": "2026-12-04",
   "value": 136445,
   "units": 2,
@@ -118,5 +108,55 @@
   "partner": "Diana Marcela Sandoval Zambrano (Bora Bora, Neiva)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA 1.628.336 (IVA 309.384, total 1.937.720), sin descuento; 25 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-16",
+  "value": 109159,
+  "units": 1,
+  "invoice": "#36418",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 129.900 + envío 0 − IVA 20.741"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-20",
+  "value": 218319,
+  "units": 2,
+  "invoice": "#36653",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 259.800 + envío 0 − IVA 41.481"
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-16",
+  "value": 9432730,
+  "units": 116,
+  "invoice": "RFEL8514",
+  "partner": "Falabella de Colombia SAS",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 9.432.730 (IVA 1.792.219, total 11.224.949), sin descuento; 116 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-17",
+  "value": 45393200,
+  "units": 748,
+  "invoice": "RFEL8515",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 45.393.200 (IVA 8.624.708, total 54.017.908), sin descuento; 748 prendas/accesorios con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-18",
+  "value": 1976857,
+  "units": 22,
+  "invoice": "RFEL8518",
+  "partner": "Durley Betancourth Tovar (Pitalito)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 1.976.857 (IVA 375.603, total 2.352.460) incl. envío nacional $25,210; 22 prendas (23 cantidades − 1 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  }
 ]
