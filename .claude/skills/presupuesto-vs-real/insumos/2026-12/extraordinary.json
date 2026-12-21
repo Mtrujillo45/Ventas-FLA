@@ -42,5 +42,16 @@
   "units": 50,
   "note": "USD 1.000 (mercancía USD 900 + flete y seguro USD 100, CIP), TRM 3.530,93. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE.",
   "carpeta": "FACTURA EXPOR (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-15",
+  "invoice": "RFEL8513",
+  "category": "CONSIGNACION",
+  "partner": "Cristalina Swimwear (Miami)",
+  "description": "Despacho en consignación — 21 prendas",
+  "value": 3148748,
+  "units": 21,
+  "note": "USD 899 (mercancía USD 799 + flete y seguro USD 100, CIP), TRM 3.502,50. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE.",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)"
  }
 ]
