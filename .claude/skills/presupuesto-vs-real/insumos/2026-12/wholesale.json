@@ -158,5 +158,45 @@
   "partner": "Durley Betancourth Tovar (Pitalito)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA 1.976.857 (IVA 375.603, total 2.352.460) incl. envío nacional $25,210; 22 prendas (23 cantidades − 1 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-21",
+  "value": 4830857,
+  "units": 37,
+  "invoice": "RFEL8519",
+  "partner": "B&M Sociedad Anónima (Guatemala)",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "USD 1.402 × TRM 3.445,69, FCA; 37 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-22",
+  "value": 2181370,
+  "units": 31,
+  "invoice": "RFEL8521",
+  "partner": "Nathalie Toro Ruiz (Granada)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 2.181.370 (IVA 414.460, total 2.595.830) incl. envío nacional $42,017; 31 prendas/accesorios (32 cantidades − 1 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-22",
+  "value": 2073748,
+  "units": 32,
+  "invoice": "RFEL8522",
+  "partner": "Nathalie Toro Ruiz (Granada)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 2.073.748 (IVA 394.012, total 2.467.760) incl. envío nacional $40,336; 32 prendas/accesorios (33 cantidades − 1 de envío). Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-22",
+  "value": 11094504,
+  "units": 159,
+  "invoice": "RFEL8523",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 11.094.504 (IVA 2.107.956, total 13.202.460), sin descuento; 159 prendas. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  }
 ]
