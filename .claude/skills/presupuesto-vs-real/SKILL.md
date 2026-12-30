@@ -254,6 +254,21 @@ con `"category": "PAC"`); no hay que moverla a mano.
   internacionales incluye un despacho PAC de ~USD 39.000 previsto para el mes.
 - Los meses sin `pacEnMeta` siguen la regla de siempre (PAC fuera del cumplimiento).
 
+## Criterios de diciembre 2026 — decisiones de Mauricio (20, 27 y 30-dic-2026)
+
+Registradas en sus notas de Drive (`…-mompossina-…md`, dueño operaciones@):
+- **Asesorías a mayoristas** (RFEL8506, 8508, 8516, 8517, 8520): son producto que se
+  cobra como asesoría → cuentan como venta de su canal desde diciembre de 2026
+  (unidades en 0). Los meses cerrados no se recalculan. Las remisiones en
+  consignación siguen fuera.
+- **RFEL8515 de Patopati** (y su nota crédito 39): PAC, fuera del cumplimiento.
+- **RFEL8527 de Cristalina**: venta en firme, internacional. Aplica solo a esa
+  factura; RFEL8501/8502 siguen en consignación, por confirmar.
+- **Dulce Menta**: su factura es la venta de lo enviado en consignación → venta real.
+- **Cruzar siempre Drive con el `REPORTE DE VENTAS MENSUAL MOMPOSSINA`** (hoja de
+  comercial@): trae facturas cuyo PDF no está compartido con operaciones@. Revisar
+  también las notas de decisión recientes antes de clasificar algo como pendiente.
+
 ## Sin "ritmo" en textos — pedido del usuario 2026-10-13
 
 El "% del ritmo esperado" confundía al equipo. En la narrativa, el dashboard y el

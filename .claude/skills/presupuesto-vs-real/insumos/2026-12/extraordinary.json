@@ -53,5 +53,38 @@
   "units": 21,
   "note": "USD 899 (mercancía USD 799 + flete y seguro USD 100, CIP), TRM 3.502,50. Solo en la carpeta vieja FACTURA EXPOR: respaldo temporal (Cristalina sin sufijo PAC → consignación); falta moverla a 12. DICIEMBRE.",
   "carpeta": "FACTURA EXPOR (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-17",
+  "invoice": "RFEL8515",
+  "category": "PAC",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "description": "Paquete completo — 748 prendas/accesorios",
+  "value": 45393200,
+  "units": 748,
+  "note": "Subtotal sin IVA. PAC fuera del cumplimiento (decisión de Mauricio, 2026-12-20): la meta de diciembre no incluye paquete completo. Hasta el corte del 22-dic se contaba en nacionales. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE.",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-23",
+  "invoice": "PNCA 39",
+  "category": "PAC",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "description": "Nota crédito sobre RFEL8515 — 5 prendas/accesorios",
+  "value": -309500,
+  "units": -5,
+  "note": "Sin IVA (IVA 58.805). Resta del paquete completo RFEL8515.",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)"
+ },
+ {
+  "date": "2026-12-23",
+  "invoice": "RFEL8526",
+  "category": "CONSIGNACION",
+  "partner": "Cristalina Swimwear (Miami)",
+  "description": "Despacho en consignación — 188 prendas",
+  "value": 3472697,
+  "units": 188,
+  "note": "USD 1.000 (mercancía USD 900 + flete y seguro USD 100, CIP), TRM 3.472,70. Sin sufijo PAC → consignación. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE.",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)"
  }
 ]
