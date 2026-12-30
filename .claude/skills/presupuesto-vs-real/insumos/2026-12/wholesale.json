@@ -103,11 +103,11 @@
   "channel": "nacional",
   "date": "2026-12-14",
   "value": 1628336,
-  "units": 25,
+  "units": 24,
   "invoice": "RFEL8512",
   "partner": "Diana Marcela Sandoval Zambrano (Bora Bora, Neiva)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
-  "note": "Subtotal sin IVA 1.628.336 (IVA 309.384, total 1.937.720), sin descuento; 25 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+  "note": "Subtotal sin IVA 1.628.336 (IVA 309.384, total 1.937.720), sin descuento, incl. envío nacional $40.336; 24 prendas/accesorios (25 cantidades − 1 de envío) con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  },
  {
   "channel": "nacional",
@@ -138,16 +138,6 @@
   "partner": "Falabella de Colombia SAS",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA 9.432.730 (IVA 1.792.219, total 11.224.949), sin descuento; 116 prendas con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
- },
- {
-  "channel": "nacional",
-  "date": "2026-12-17",
-  "value": 45393200,
-  "units": 748,
-  "invoice": "RFEL8515",
-  "partner": "Patopati S.A.S. (Medellín)",
-  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
-  "note": "Subtotal sin IVA 45.393.200 (IVA 8.624.708, total 54.017.908), sin descuento; 748 prendas/accesorios con detalle de referencia y talla. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
  },
  {
   "channel": "nacional",
@@ -198,5 +188,115 @@
   "partner": "Creemos que todo es posible SAS (Wanitta)",
   "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
   "note": "Subtotal sin IVA 11.094.504 (IVA 2.107.956, total 13.202.460), sin descuento; 159 prendas. Solo en la carpeta vieja FACTURAS NACIONALES: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-10",
+  "value": 1638594,
+  "units": 0,
+  "invoice": "RFEL8506",
+  "partner": "Colnic S.A. (Managua, Nicaragua)",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "Facturada como asesoría en diseño, sin unidades. Cuenta como venta del canal (decisión de Mauricio, 2026-12-27: es producto que se cobra como asesoría). USD 470. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-10",
+  "value": 38350,
+  "units": 0,
+  "invoice": "RFEL8508",
+  "partner": "Shop Greta SRL",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "Facturada como asesoría en diseño, sin unidades. Cuenta como venta del canal (decisión de Mauricio, 2026-12-27: es producto que se cobra como asesoría). USD 11. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-17",
+  "value": 890756,
+  "units": 0,
+  "invoice": "RFEL8516",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Facturada como asesoría en diseño, sin unidades. Cuenta como venta del canal (decisión de Mauricio, 2026-12-27: es producto que se cobra como asesoría). Subtotal sin IVA. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-17",
+  "value": 33640402,
+  "units": 0,
+  "invoice": "RFEL8517",
+  "partner": "Cristalina Swimwear (Miami)",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "Facturada como asesoría en diseño, sin unidades. Cuenta como venta del canal (decisión de Mauricio, 2026-12-27: es producto que se cobra como asesoría). USD 9.677,60 × TRM 3.476,11. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-22",
+  "value": 8549017,
+  "units": 0,
+  "invoice": "RFEL8520",
+  "partner": "Ana Mercedes Marenco (Managua)",
+  "carpeta": "FACTURA EXPOR (carpeta vieja)",
+  "note": "Facturada como asesoría en diseño, sin unidades. Cuenta como venta del canal (decisión de Mauricio, 2026-12-27: es producto que se cobra como asesoría). USD 2.510,12 × TRM 3.405,82. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-23",
+  "value": 3415169,
+  "units": 47,
+  "invoice": "RFEL8524",
+  "partner": "Patopati S.A.S. (Medellín)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal 5.219.698 − descuento 1.804.529, sin IVA (IVA 648.882, total 4.064.051); 47 prendas. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-23",
+  "value": 6701092,
+  "units": 95,
+  "invoice": "RFEL8525",
+  "partner": "Creemos que todo es posible SAS (Wanitta)",
+  "carpeta": "FACTURAS NACIONALES (carpeta vieja)",
+  "note": "Subtotal sin IVA 6.701.092 (IVA 1.273.208, total 7.974.300); 95 prendas. Solo en la carpeta vieja: respaldo temporal, falta moverla a 12. DICIEMBRE."
+ },
+ {
+  "channel": "internacional",
+  "date": "2026-12-23",
+  "value": 15656668,
+  "units": 0,
+  "invoice": "RFEL8527",
+  "partner": "Cristalina Swimwear (Miami)",
+  "carpeta": "REPORTE DE VENTAS MENSUAL de comercial@ (sin acceso al PDF)",
+  "note": "USD 4.508,50. Venta en firme (decisión de Mauricio, 2026-12-30). Unidades por confirmar."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-23",
+  "value": 1259597,
+  "units": 0,
+  "invoice": "RFEL8528",
+  "partner": "Claudia Gonzalez",
+  "carpeta": "REPORTE DE VENTAS MENSUAL de comercial@ (sin acceso al PDF)",
+  "note": "Subtotal sin IVA, tipo Firme (IVA 239.323, total 1.498.920). Unidades por confirmar."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-28",
+  "value": 14401689,
+  "units": 0,
+  "invoice": "RFEL8529",
+  "partner": "Dulce Menta SAS",
+  "carpeta": "REPORTE DE VENTAS MENSUAL de comercial@ (sin acceso al PDF)",
+  "note": "Subtotal sin IVA (IVA 2.736.321, total 17.138.010). Factura lo ya vendido de la mercancía en consignación: venta real (decisión de Mauricio, 2026-12-30). Unidades por confirmar."
+ },
+ {
+  "channel": "nacional",
+  "date": "2026-12-29",
+  "value": 109159,
+  "units": 1,
+  "invoice": "#36982",
+  "partner": "Falabella (marketplace vía Shopify)",
+  "carpeta": "Shopify (Falabella marketplace)",
+  "note": "Sin IVA: subtotal 129.900 + envío 0 − IVA 20.741"
  }
 ]
